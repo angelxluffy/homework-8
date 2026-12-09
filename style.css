@@ -1,0 +1,105 @@
+*{
+    box-sizing: brder-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4edf2;
+    padding: 30px 15px;
+    color: #333;
+}
+
+.container {
+    max-width: 500px;
+    margin:30px auto;
+    background:white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #75445f;
+    margin-bottom: 10px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 25px;
+    color:#666;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #a66b8c;
+    background: #fff7fb;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    background: #75445f;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+button:hover {
+    background: #593248;
+}
+
+.error {
+    color: #d62828;
+    display: block;
+    margin-top: 5px;
+    font-size: 13px;
+}
+
+.success {
+    color: green;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.api-section h2 {
+    color: #75445f;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+#apiResult {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
